@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "atlas": "assets/spritesheet-extended.png",
+  "encoded_bytes": 2248264,
+  "sha256": "4c3f4c23a2c58321a4113da551047329a6f1b192f357684f68d0f6ceac01386c",
+  "jump": {
+    "idle_baseline": 201,
+    "jump_baselines": [
+      201,
+      191,
+      180,
+      190,
+      201
+    ],
+    "airborne_lift_pixels": 21,
+    "landing_delta_pixels": 0
+  },
+  "look_registration": {
+    "neutral_center_x": 95.5,
+    "look_centers_x": [
+      94.0,
+      96.0,
+      96.0,
+      96.5,
+      96.5,
+      95.5,
+      94.5,
+      96.5,
+      94.0,
+      95.5,
+      95.5,
+      96.5,
+      96.0,
+      94.5,
+      95.5,
+      96.5
+    ],
+    "look_widths": [
+      98,
+      94,
+      92,
+      93,
+      93,
+      91,
+      89,
+      95,
+      98,
+      95,
+      93,
+      91,
+      90,
+      89,
+      91,
+      91
+    ],
+    "maximum_center_drift_pixels": 1.5,
+    "maximum_width_ratio": 1.101123595505618
+  },
+  "errors": [],
+  "warnings": [
+    "157.5->180 diff is a local outlier (1917 pixels vs neighbor average 1044)",
+    "337.5->000 diff is a local outlier (1812 pixels vs neighbor average 888)"
+  ]
+}
