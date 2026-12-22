@@ -30,4 +30,4 @@ python tools/sprites.py --export frames
 
 ## 权利说明
 
-供私人归档，未附开源许可证。详情见 [NOTICE.md](NOTICE.md)。
+本仓库公开仅供预览，保留所有权利，未附开源许可证。公开可见不代表授予复制、使用、再分发或商用许可。详情见 [NOTICE.md](NOTICE.md)。
